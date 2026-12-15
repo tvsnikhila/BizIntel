@@ -1,0 +1,6 @@
+region_code,region_name,hub_city,country
+NORTH,North,New Delhi,India
+SOUTH,South,Bengaluru,India
+EAST,East,Kolkata,India
+WEST,West,Mumbai,India
+CENTRAL,Central,Nagpur,India

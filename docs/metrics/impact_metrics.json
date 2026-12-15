@@ -1,0 +1,727 @@
+{
+  "measured_at": "2026-12-15T12:56:24+00:00",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "cpu_count": 2
+  },
+  "etl": {
+    "status": "SUCCESS",
+    "duration_seconds": 20.768,
+    "files": 9,
+    "rows_read": 84400,
+    "rows_loaded": 82582,
+    "rows_rejected": 586,
+    "duplicates_removed": 1232,
+    "rows_per_second": 4063.9,
+    "per_dataset": [
+      {
+        "dataset_type": "regions",
+        "rows_read": 5,
+        "exact_duplicates_removed": 0,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 5,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 100.0,
+        "validity_after": 100.0,
+        "duration_seconds": 0.021,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {},
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "region_code": 0,
+            "region_name": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "business_units",
+        "rows_read": 5,
+        "exact_duplicates_removed": 0,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 5,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 100.0,
+        "validity_after": 100.0,
+        "duration_seconds": 0.011,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {},
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "business_unit_code": 0,
+            "business_unit_name": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "sales_channels",
+        "rows_read": 4,
+        "exact_duplicates_removed": 0,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 4,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 100.0,
+        "validity_after": 100.0,
+        "duration_seconds": 0.012,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {},
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "channel_code": 0,
+            "channel_name": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "suppliers",
+        "rows_read": 15,
+        "exact_duplicates_removed": 0,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 15,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 100.0,
+        "validity_after": 100.0,
+        "duration_seconds": 0.097,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {},
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "supplier_id": 0,
+            "supplier_name": 0,
+            "lead_time_days": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "products",
+        "rows_read": 243,
+        "exact_duplicates_removed": 3,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 240,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 67.08,
+        "validity_after": 100.0,
+        "duration_seconds": 0.084,
+        "metrics": {
+          "imputations": {
+            "subcategory": 8
+          },
+          "format_fixes": {
+            "category_standardized": 48,
+            "list_price_format_normalized": 24
+          },
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "category": 0,
+            "unit_cost": 0,
+            "list_price": 0,
+            "product_id": 0,
+            "product_name": 0,
+            "business_unit_code": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "customers",
+        "rows_read": 8080,
+        "exact_duplicates_removed": 80,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 8000,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 54.22,
+        "validity_after": 100.0,
+        "duration_seconds": 2.056,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {
+            "email_normalized": 1000,
+            "customer_type_standardized": 800,
+            "signup_date_format_normalized": 2415
+          },
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "customer_id": 0,
+            "region_code": 0,
+            "customer_name": 0,
+            "customer_type": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "sales",
+        "rows_read": 51107,
+        "exact_duplicates_removed": 754,
+        "key_duplicates_removed": 149,
+        "rows_rejected": 580,
+        "rows_loaded": 49624,
+        "completeness_before": 99.92,
+        "completeness_after": 100.0,
+        "validity_before": 5.08,
+        "validity_after": 98.84,
+        "duration_seconds": 14.108,
+        "metrics": {
+          "imputations": {
+            "region (from customer)": 502,
+            "discount_pct (missing -> 0)": 1004
+          },
+          "format_fixes": {
+            "region_standardized": 34258,
+            "discount_percent_converted": 277,
+            "sales_channel_standardized": 37269,
+            "unit_price_format_normalized": 1505,
+            "transaction_date_format_normalized": 14975
+          },
+          "rejection_reasons": {
+            "Missing quantity": 100,
+            "Unknown product_id": 50,
+            "Missing customer_id": 200,
+            "Non-positive quantity": 98,
+            "Non-positive unit_price": 50,
+            "discount_pct out of range": 7,
+            "Unparseable transaction_date": 25,
+            "transaction_date outside allowed range": 50
+          },
+          "null_counts_before": {
+            "quantity": 100,
+            "product_id": 0,
+            "unit_price": 0,
+            "customer_id": 200,
+            "sales_channel": 0,
+            "transaction_id": 0,
+            "transaction_date": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "inventory",
+        "rows_read": 21305,
+        "exact_duplicates_removed": 210,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 0,
+        "rows_loaded": 21095,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 59.56,
+        "validity_after": 100.0,
+        "duration_seconds": 3.417,
+        "metrics": {
+          "imputations": {
+            "unit_cost (from product master)": 210
+          },
+          "format_fixes": {
+            "quantity_sign_corrected": 809,
+            "movement_type_standardized": 2109,
+            "movement_date_format_normalized": 6301
+          },
+          "rejection_reasons": {},
+          "null_counts_before": {
+            "quantity": 0,
+            "product_id": 0,
+            "movement_id": 0,
+            "movement_date": 0,
+            "movement_type": 0
+          }
+        }
+      },
+      {
+        "dataset_type": "expenses",
+        "rows_read": 3636,
+        "exact_duplicates_removed": 36,
+        "key_duplicates_removed": 0,
+        "rows_rejected": 6,
+        "rows_loaded": 3594,
+        "completeness_before": 100.0,
+        "completeness_after": 100.0,
+        "validity_before": 42.13,
+        "validity_after": 99.83,
+        "duration_seconds": 0.873,
+        "metrics": {
+          "imputations": {},
+          "format_fixes": {
+            "region_standardized": 600,
+            "amount_format_normalized": 449,
+            "business unit_standardized": 600,
+            "expense_date_format_normalized": 1078
+          },
+          "rejection_reasons": {
+            "Non-positive amount": 6
+          },
+          "null_counts_before": {
+            "amount": 0,
+            "region": 0,
+            "category": 0,
+            "expense_id": 0,
+            "expense_date": 0,
+            "business_unit": 0
+          }
+        }
+      }
+    ]
+  },
+  "analytics": {
+    "status": "SUCCESS",
+    "duration_seconds": 6.779,
+    "summary": {
+      "segmentation": {
+        "customers": 6158,
+        "segments": {
+          "Champions": 1445,
+          "Potential Loyalists": 830,
+          "Lost": 817,
+          "At Risk": 669,
+          "Hibernating": 551,
+          "Need Attention": 538,
+          "Can't Lose Them": 426,
+          "Loyal Customers": 416,
+          "About to Sleep": 278,
+          "Promising": 140,
+          "New Customers": 48
+        },
+        "kmeans": {
+          "k": 4,
+          "silhouette": 0.3441,
+          "silhouette_by_k": {
+            "3": 0.3327,
+            "4": 0.3441,
+            "5": 0.3294,
+            "6": 0.3276
+          }
+        },
+        "annual_churn_rate": 0.441,
+        "seconds": 2.125
+      },
+      "forecasting": {
+        "series": 18,
+        "skipped": [],
+        "selected_models": {
+          "revenue:total:All": "ridge_fourier",
+          "revenue:region:Central": "ridge_fourier",
+          "revenue:region:East": "ridge_fourier",
+          "revenue:region:North": "ridge_fourier",
+          "revenue:region:South": "ridge_fourier",
+          "revenue:region:West": "seasonal_naive_growth",
+          "revenue:business_unit:Consumer Electronics": "ridge_fourier",
+          "revenue:business_unit:Fashion & Beauty": "ridge_fourier",
+          "revenue:business_unit:Grocery & Essentials": "ridge_fourier",
+          "revenue:business_unit:Home & Living": "seasonal_naive_growth",
+          "revenue:business_unit:Sports & Outdoors": "ridge_fourier",
+          "demand:category:Apparel": "seasonal_naive",
+          "demand:category:Beauty": "seasonal_naive",
+          "demand:category:Electronics": "seasonal_naive",
+          "demand:category:Furniture": "seasonal_naive_growth",
+          "demand:category:Grocery": "seasonal_naive",
+          "demand:category:Home & Kitchen": "seasonal_naive",
+          "demand:category:Sports": "ridge_fourier"
+        },
+        "seconds": 1.348
+      },
+      "anomalies": {
+        "anomalies": 92,
+        "by_domain": {
+          "sales": 61,
+          "expenses": 26,
+          "inventory": 5
+        },
+        "seconds": 2.565
+      },
+      "recommendations": {
+        "recommendations": 20,
+        "by_priority": {
+          "High": 11,
+          "Medium": 7,
+          "Low": 2
+        },
+        "seconds": 0.729
+      }
+    }
+  },
+  "forecast_accuracy": [
+    {
+      "forecast_type": "revenue",
+      "scope_type": "total",
+      "scope_value": "All",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 1065174.84,
+      "rmse": 1331695.17,
+      "mape": 14.04,
+      "baseline_mae": 1316177.12,
+      "baseline_mape": 18.86,
+      "mae_improvement_pct": 19.07
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "region",
+      "scope_value": "Central",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 227047.98,
+      "rmse": 313927.94,
+      "mape": 27.12,
+      "baseline_mae": 260346.9,
+      "baseline_mape": 34.39,
+      "mae_improvement_pct": 12.79
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "region",
+      "scope_value": "East",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 326473.83,
+      "rmse": 714810.16,
+      "mape": 32.19,
+      "baseline_mae": 779773.8,
+      "baseline_mape": 100.86,
+      "mae_improvement_pct": 58.13
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "region",
+      "scope_value": "North",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 355654.71,
+      "rmse": 542680.53,
+      "mape": 16.92,
+      "baseline_mae": 700170.09,
+      "baseline_mape": 39.82,
+      "mae_improvement_pct": 49.2
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "region",
+      "scope_value": "South",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 305314.64,
+      "rmse": 398339.94,
+      "mape": 15.29,
+      "baseline_mae": 345272.21,
+      "baseline_mape": 18.5,
+      "mae_improvement_pct": 11.57
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "region",
+      "scope_value": "West",
+      "model_name": "seasonal_naive_growth",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 415562.71,
+      "rmse": 522651.46,
+      "mape": 24.61,
+      "baseline_mae": 427184.48,
+      "baseline_mape": 25.14,
+      "mae_improvement_pct": 2.72
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "business_unit",
+      "scope_value": "Consumer Electronics",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 923170.69,
+      "rmse": 1176520.58,
+      "mape": 17.28,
+      "baseline_mae": 1246315.95,
+      "baseline_mape": 25.73,
+      "mae_improvement_pct": 25.93
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "business_unit",
+      "scope_value": "Fashion & Beauty",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 65489.18,
+      "rmse": 79718.44,
+      "mape": 10.31,
+      "baseline_mae": 76356.82,
+      "baseline_mape": 11.31,
+      "mae_improvement_pct": 14.23
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "business_unit",
+      "scope_value": "Grocery & Essentials",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 16071.79,
+      "rmse": 21926.55,
+      "mape": 20.89,
+      "baseline_mae": 21073.87,
+      "baseline_mape": 27.78,
+      "mae_improvement_pct": 23.74
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "business_unit",
+      "scope_value": "Home & Living",
+      "model_name": "seasonal_naive_growth",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 151728.9,
+      "rmse": 187343.33,
+      "mape": 19.84,
+      "baseline_mae": 155424.13,
+      "baseline_mape": 20.37,
+      "mae_improvement_pct": 2.38
+    },
+    {
+      "forecast_type": "revenue",
+      "scope_type": "business_unit",
+      "scope_value": "Sports & Outdoors",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 183785.58,
+      "rmse": 239688.12,
+      "mape": 27.18,
+      "baseline_mae": 203474.09,
+      "baseline_mape": 30.62,
+      "mae_improvement_pct": 9.68
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Apparel",
+      "model_name": "seasonal_naive",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 50.5,
+      "rmse": 60.55,
+      "mape": 14.31,
+      "baseline_mae": 50.5,
+      "baseline_mape": 14.31,
+      "mae_improvement_pct": 0.0
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Beauty",
+      "model_name": "seasonal_naive",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 50.63,
+      "rmse": 65.51,
+      "mape": 18.32,
+      "baseline_mae": 50.63,
+      "baseline_mape": 18.32,
+      "mae_improvement_pct": 0.0
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Electronics",
+      "model_name": "seasonal_naive",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 50.75,
+      "rmse": 65.1,
+      "mape": 14.79,
+      "baseline_mae": 50.75,
+      "baseline_mape": 14.79,
+      "mae_improvement_pct": 0.0
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Furniture",
+      "model_name": "seasonal_naive_growth",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 14.56,
+      "rmse": 18.74,
+      "mape": 31.87,
+      "baseline_mae": 17.19,
+      "baseline_mape": 36.42,
+      "mae_improvement_pct": 15.29
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Grocery",
+      "model_name": "seasonal_naive",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 58.19,
+      "rmse": 68.1,
+      "mape": 20.95,
+      "baseline_mae": 58.19,
+      "baseline_mape": 20.95,
+      "mae_improvement_pct": 0.0
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Home & Kitchen",
+      "model_name": "seasonal_naive",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 44.75,
+      "rmse": 54.94,
+      "mape": 13.43,
+      "baseline_mae": 44.75,
+      "baseline_mape": 13.43,
+      "mae_improvement_pct": 0.0
+    },
+    {
+      "forecast_type": "demand",
+      "scope_type": "category",
+      "scope_value": "Sports",
+      "model_name": "ridge_fourier",
+      "test_start": "2025-09-08",
+      "test_end": "2025-12-22",
+      "mae": 28.56,
+      "rmse": 35.62,
+      "mape": 16.28,
+      "baseline_mae": 40.94,
+      "baseline_mape": 22.15,
+      "mae_improvement_pct": 30.23
+    }
+  ],
+  "anomaly_checks": {
+    "flash_sale_2025_07_15_detected": true,
+    "west_marketing_2025_08_detected": true,
+    "pricing_errors_detected": 14,
+    "injected_write_offs_detected": 3
+  },
+  "reporting": {
+    "report": "Revenue by month x region, calendar 2025",
+    "warehouse_median_ms": 177.3,
+    "warehouse_p95_ms": 186.8,
+    "baseline_median_ms": 473.2,
+    "speedup_x": 2.7,
+    "warehouse_total_revenue": 289766347.1,
+    "baseline_total_revenue": 289766346.52,
+    "totals_differ_pct": 0.0
+  },
+  "api_response_times": [
+    {
+      "endpoint": "/executive/kpis",
+      "p50_ms": 168.7,
+      "p95_ms": 192.9,
+      "max_ms": 200.1
+    },
+    {
+      "endpoint": "/executive/trend",
+      "p50_ms": 85.2,
+      "p95_ms": 132.9,
+      "max_ms": 136.0
+    },
+    {
+      "endpoint": "/executive/regions",
+      "p50_ms": 51.5,
+      "p95_ms": 58.5,
+      "max_ms": 59.6
+    },
+    {
+      "endpoint": "/executive/alerts",
+      "p50_ms": 83.0,
+      "p95_ms": 108.8,
+      "max_ms": 109.6
+    },
+    {
+      "endpoint": "/sales/breakdown",
+      "p50_ms": 48.4,
+      "p95_ms": 71.5,
+      "max_ms": 75.6
+    },
+    {
+      "endpoint": "/sales/growth/monthly",
+      "p50_ms": 64.7,
+      "p95_ms": 77.5,
+      "max_ms": 79.1
+    },
+    {
+      "endpoint": "/sales/products",
+      "p50_ms": 87.0,
+      "p95_ms": 118.0,
+      "max_ms": 118.4
+    },
+    {
+      "endpoint": "/customers/summary",
+      "p50_ms": 82.1,
+      "p95_ms": 88.6,
+      "max_ms": 89.6
+    },
+    {
+      "endpoint": "/customers/retention",
+      "p50_ms": 33.4,
+      "p95_ms": 38.6,
+      "max_ms": 39.9
+    },
+    {
+      "endpoint": "/customers/cohorts",
+      "p50_ms": 54.1,
+      "p95_ms": 66.3,
+      "max_ms": 87.1
+    },
+    {
+      "endpoint": "/inventory/summary",
+      "p50_ms": 50.0,
+      "p95_ms": 73.8,
+      "max_ms": 74.3
+    },
+    {
+      "endpoint": "/inventory/stock",
+      "p50_ms": 18.6,
+      "p95_ms": 24.4,
+      "max_ms": 24.9
+    },
+    {
+      "endpoint": "/forecast",
+      "p50_ms": 9.5,
+      "p95_ms": 11.3,
+      "max_ms": 11.5
+    },
+    {
+      "endpoint": "/recommendations",
+      "p50_ms": 6.4,
+      "p95_ms": 7.6,
+      "max_ms": 9.5
+    },
+    {
+      "endpoint": "/anomalies",
+      "p50_ms": 6.3,
+      "p95_ms": 8.4,
+      "max_ms": 9.0
+    },
+    {
+      "endpoint": "/etl/quality",
+      "p50_ms": 7.3,
+      "p95_ms": 8.9,
+      "max_ms": 9.0
+    }
+  ],
+  "test_coverage": {
+    "percent_covered": 94.55,
+    "statements": 2952,
+    "source": "pytest-cov JSON report"
+  }
+}

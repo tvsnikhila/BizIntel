@@ -1,0 +1,244 @@
+product_id,product_name,category,subcategory,business_unit_code,supplier_id,list_price,unit_cost,reorder_point
+P0001,Deluxe Smartphone,ELECTRONICS ,Mobiles,ELEC,SUP003,2299.0,2014.37,8.0
+P0002,Zen Power Bank,Electronics,Wearables,ELEC,SUP005,13279.0,10058.46,12.0
+P0003,Smart Smartphone,Electronics,Laptops,ELEC,SUP003,37839.0,27501.25,8.0
+P0004,Aero Power Bank,Electronics,Audio,ELEC,SUP001,3759.0,2921.41,8.0
+P0005,Pro Tablet,Electronics,Mobiles,ELEC,SUP001,10359.0,8926.34,76.0
+P0006,Zen Monitor,Electronics,Audio,ELEC,SUP015,2159.0,1572.09,88.0
+P0007,Essential Tablet,Electronics,Accessories,ELEC,SUP003,26599.0,20331.03,22.0
+P0008,Zen Power Bank Plus,Electronics,Audio,ELEC,SUP011,9999.0,7255.64,19.0
+P0009,Essential Earbuds,Electronics,Laptops,ELEC,SUP010,2509.0,1992.1,8.0
+P0010,Prime Power Bank,ELECTRONICS ,Audio,ELEC,SUP003,5799.0,4761.27,8.0
+P0011,Deluxe Tablet,Electronics,Laptops,ELEC,SUP012,49679.0,47293.05,14.0
+P0012,Eco Earbuds,Electronics,Wearables,ELEC,SUP009,34319.0,26169.41,9.0
+P0013,Royal Smartphone,Electronics,Audio,ELEC,SUP009,4339.0,3244.35,102.0
+P0014,Deluxe Speaker,Electronics,Mobiles,ELEC,SUP010,2439.0,1876.6,3.0
+P0015,Deluxe Monitor,ELECTRONICS ,Wearables,ELEC,SUP003,47369.0,40513.12,17.0
+P0016,Zen Monitor Plus,Electronics,Mobiles,ELEC,SUP004,26909.0,19828.69,107.0
+P0017,Lite Earbuds,Electronics,Mobiles,ELEC,SUP009,2129.0,1637.39,14.0
+P0018,Deluxe Tablet Plus,ELECTRONICS ,Accessories,ELEC,SUP008,8369.0,6577.42,42.0
+P0019,Royal Tablet,Electronics,Mobiles,ELEC,SUP011,46559.0,39968.48,46.0
+P0020,Pro Earbuds,Electronics,Accessories,ELEC,SUP011,7029.0,5205.83,16.0
+P0021,Max Tablet,Electronics,Audio,ELEC,SUP008,"₹24,989.00",20773.45,11.0
+P0022,Eco Smartwatch,Electronics,Laptops,ELEC,SUP012,"₹2,589.00",1842.07,10.0
+P0023,Max Laptop,Electronics,Accessories,ELEC,SUP010,11539.0,8209.94,10.0
+P0024,Royal Tablet Plus,electronics,Laptops,ELEC,SUP002,57109.0,42877.62,19.0
+P0025,Royal Smartwatch,Electronics,Mobiles,ELEC,SUP011,15729.0,13496.33,4.0
+P0026,Urban Laptop,Electronics,Wearables,ELEC,SUP007,8019.0,5865.32,10.0
+P0027,Nova Tablet,Electronics,Laptops,ELEC,SUP002,4569.0,3265.38,14.0
+P0028,Essential Monitor,Electronics,Mobiles,ELEC,SUP010,32869.0,28295.1,32.0
+P0029,Zen Smartphone,Electronics,Audio,ELEC,SUP004,"₹2,089.00",1501.02,24.0
+P0030,Classic Monitor,Electronics,Audio,ELEC,SUP010,26329.0,22230.19,9.0
+P0031,Zen Smartwatch,Electronics,Wearables,ELEC,SUP013,1529.0,1331.3,12.0
+P0032,Deluxe Tablet Mini,ELECTRONICS ,Mobiles,ELEC,SUP012,34429.0,29942.84,56.0
+P0033,Urban Earbuds,Electronics,Mobiles,ELEC,SUP002,33009.0,28809.36,10.0
+P0034,Pro Tablet Plus,Electronics,Mobiles,ELEC,SUP013,23439.0,17968.29,8.0
+P0035,Nova Smartwatch,Electronics,Wearables,ELEC,SUP012,4069.0,3060.77,7.0
+P0036,Essential Earbuds Plus,Electronics,Laptops,ELEC,SUP011,"₹14,569.00",12709.66,8.0
+P0037,Max Monitor,Electronics,,ELEC,SUP007,2099.0,1777.78,20.0
+P0038,Urban Earbuds Plus,Electronics,Wearables,ELEC,SUP009,15689.0,12189.81,132.0
+P0039,Eco Power Bank,Electronics,Wearables,ELEC,SUP003,"₹19,819.00",15124.63,62.0
+P0040,Lite Earbuds Plus,Electronics,Wearables,ELEC,SUP003,6659.0,5291.57,4.0
+P0041,Nova Smartwatch Plus,Electronics,Accessories,ELEC,SUP015,4619.0,3708.95,20.0
+P0042,Urban Smartwatch,Electronics,Audio,ELEC,SUP014,3349.0,2592.48,5.0
+P0043,Classic Smartphone,Electronics,Laptops,ELEC,SUP006,8619.0,7234.73,29.0
+P0044,Smart Smartwatch,Electronics,Audio,ELEC,SUP004,16369.0,12482.38,15.0
+P0045,Nova Smartwatch Mini,Electronics,Laptops,ELEC,SUP013,7369.0,5654.36,10.0
+P0046,Nova Kettle,home & kitchen,Decor,HOME,SUP005,6169.0,4005.37,11.0
+P0047,Nova Pressure Cooker,Home & Kitchen,Cookware,HOME,SUP001,4689.0,3053.34,29.0
+P0048,Pro Wall Clock,Home & Kitchen,Appliances,HOME,SUP008,359.0,249.1,14.0
+P0049,Lite Wall Clock,home & kitchen,Storage,HOME,SUP011,3439.0,2569.15,13.0
+P0050,Zen Storage Box,Home & Kitchen,,HOME,SUP008,499.0,314.29,59.0
+P0051,Max Dinner Set,Home & Kitchen,Appliances,HOME,SUP012,7879.0,4692.57,22.0
+P0052,Deluxe Dinner Set,Home & Kitchen,Cookware,HOME,SUP011,1069.0,1050.43,5.0
+P0053,Prime Dinner Set,Home & Kitchen,Storage,HOME,SUP014,509.0,364.86,20.0
+P0054,Aero Storage Box,HOME & KITCHEN ,Cookware,HOME,SUP008,4719.0,2604.58,8.0
+P0055,Urban Pressure Cooker,Home & Kitchen,Appliances,HOME,SUP008,389.0,232.99,10.0
+P0056,Royal Lamp,Home & Kitchen,Cookware,HOME,SUP010,539.0,306.46,16.0
+P0057,Prime Kettle,home & kitchen,Appliances,HOME,SUP001,1499.0,948.43,12.0
+P0058,Pro Wall Clock Plus,home & kitchen,Appliances,HOME,SUP011,4789.0,2981.07,12.0
+P0059,Nova Wall Clock,Home & Kitchen,Storage,HOME,SUP006,359.0,242.93,18.0
+P0060,Deluxe Kettle,Home & Kitchen,Appliances,HOME,SUP008,1459.0,869.96,178.0
+P0061,Max Dinner Set Plus,Home & Kitchen,Appliances,HOME,SUP013,"₹2,059.00",1194.11,8.0
+P0062,Royal Storage Box,Home & Kitchen,,HOME,SUP006,1109.0,628.28,22.0
+P0063,Lite Storage Box,Home & Kitchen,Storage,HOME,SUP011,559.0,416.47,9.0
+P0064,Urban Dinner Set,Home & Kitchen,Appliances,HOME,SUP003,2139.0,1601.12,20.0
+P0065,Deluxe Lamp,Home & Kitchen,Appliances,HOME,SUP015,7539.0,4718.87,14.0
+P0066,Nova Storage Box,Home & Kitchen,Storage,HOME,SUP007,3199.0,1782.99,6.0
+P0067,Vista Storage Box,home & kitchen,Decor,HOME,SUP015,3319.0,2197.12,10.0
+P0068,Essential Kettle,Home & Kitchen,Decor,HOME,SUP015,7599.0,5261.2,11.0
+P0069,Nova Wall Clock Plus,Home & Kitchen,,HOME,SUP008,449.0,333.07,105.0
+P0070,Prime Dinner Set Plus,home & kitchen,Storage,HOME,SUP010,"₹1,379.00",764.54,52.0
+P0071,Pro Wall Clock Mini,Home & Kitchen,Cookware,HOME,SUP001,4179.0,2361.38,7.0
+P0072,Max Kettle,Home & Kitchen,Decor,HOME,SUP010,429.0,263.81,92.0
+P0073,Nova Dinner Set,home & kitchen,Cookware,HOME,SUP014,3399.0,2004.82,7.0
+P0074,Prime Lamp,Home & Kitchen,Decor,HOME,SUP004,5019.0,3759.73,10.0
+P0075,Deluxe Storage Box,HOME & KITCHEN ,Decor,HOME,SUP004,1119.0,638.81,46.0
+P0076,Prime Lamp Plus,Home & Kitchen,Decor,HOME,SUP009,₹939.00,543.99,10.0
+P0077,Zen Mixer Grinder,home & kitchen,Decor,HOME,SUP002,739.0,423.22,6.0
+P0078,Smart Lamp,Home & Kitchen,Decor,HOME,SUP005,3169.0,1865.0,20.0
+P0079,Lite Lamp,Home & Kitchen,Storage,HOME,SUP011,469.0,297.83,127.0
+P0080,Prime Wall Clock,Home & Kitchen,Appliances,HOME,SUP003,1089.0,617.4,8.0
+P0081,Smart Pressure Cooker,Home & Kitchen,Appliances,HOME,SUP007,369.0,261.84,66.0
+P0082,Vista Lamp,Home & Kitchen,Storage,HOME,SUP012,929.0,618.64,28.0
+P0083,Max Mixer Grinder,HOME & KITCHEN ,Decor,HOME,SUP005,759.0,433.09,89.0
+P0084,Prime Storage Box,Home & Kitchen,Decor,HOME,SUP010,1709.0,1028.03,9.0
+P0085,Lite Mixer Grinder,Home & Kitchen,Appliances,HOME,SUP014,659.0,643.4,6.0
+P0086,Smart Kettle,Home & Kitchen,Decor,HOME,SUP007,1899.0,1865.35,26.0
+P0087,Prime Kettle Plus,Home & Kitchen,Storage,HOME,SUP005,"₹7,859.00",4833.92,15.0
+P0088,Nova Office Chair,FURNITURE ,Bedroom,HOME,SUP005,13749.0,10747.03,10.0
+P0089,Aero Wardrobe,Furniture,Office,HOME,SUP012,9689.0,7688.69,8.0
+P0090,Pro Wardrobe,Furniture,Bedroom,HOME,SUP004,5839.0,4602.33,34.0
+P0091,Royal Study Table,Furniture,Bedroom,HOME,SUP012,3439.0,2682.12,32.0
+P0092,Classic Office Chair,FURNITURE ,Bedroom,HOME,SUP004,5259.0,3921.25,8.0
+P0093,Urban Sofa,Furniture,Living Room,HOME,SUP002,4059.0,2616.85,15.0
+P0094,Royal Study Table Plus,furniture,Bedroom,HOME,SUP013,7389.0,5337.53,15.0
+P0095,Vista Office Chair,FURNITURE ,Office,HOME,SUP011,7179.0,5429.86,10.0
+P0096,Royal Sofa,Furniture,Bedroom,HOME,SUP007,7349.0,4648.47,18.0
+P0097,Eco Sofa,Furniture,Living Room,HOME,SUP014,4509.0,3568.75,4.0
+P0098,Lite Sofa,Furniture,Office,HOME,SUP010,4999.0,4859.61,5.0
+P0099,Deluxe Wardrobe,Furniture,Bedroom,HOME,SUP001,14009.0,9718.95,7.0
+P0100,Vista Sneakers,Apparel,Kids,FASH,SUP013,"₹1,659.00",1024.35,19.0
+P0101,Aero Jacket,Apparel,Kids,FASH,SUP015,3319.0,1855.68,15.0
+P0102,Smart Sneakers,Apparel,Men,FASH,SUP010,2599.0,1523.85,10.0
+P0103,Zen Kurta,Apparel,Kids,FASH,SUP001,1039.0,609.35,6.0
+P0104,Essential Sneakers,APPAREL ,Kids,FASH,SUP011,419.0,258.48,65.0
+P0105,Lite Jacket,Apparel,Men,FASH,SUP002,829.0,391.28,6.0
+P0106,Nova Saree,Apparel,Men,FASH,SUP015,1969.0,1211.74,3.0
+P0107,Smart Jacket,Apparel,Women,FASH,SUP002,419.0,189.13,102.0
+P0108,Lite Jacket Plus,Apparel,Men,FASH,SUP011,3039.0,1649.45,23.0
+P0109,Classic Dress,Apparel,Kids,FASH,SUP003,789.0,776.09,20.0
+P0110,Classic Sneakers,Apparel,Men,FASH,SUP010,679.0,322.68,123.0
+P0111,Essential Saree,Apparel,Kids,FASH,SUP012,999.0,513.96,20.0
+P0112,Smart Dress,APPAREL ,Women,FASH,SUP015,3849.0,2179.09,16.0
+P0113,Classic Dress Plus,APPAREL ,Kids,FASH,SUP014,1329.0,755.41,11.0
+P0114,Max Dress,Apparel,Men,FASH,SUP003,1929.0,1196.22,6.0
+P0115,Prime T-Shirt,Apparel,Women,FASH,SUP008,2889.0,1350.56,56.0
+P0116,Urban Saree,Apparel,Men,FASH,SUP012,3019.0,2944.83,17.0
+P0117,Urban Kurta,Apparel,Kids,FASH,SUP014,2429.0,1301.98,9.0
+P0118,Classic T-Shirt,Apparel,Women,FASH,SUP012,2509.0,2459.11,5.0
+P0119,Zen Sneakers,Apparel,Kids,FASH,SUP014,3809.0,2188.54,17.0
+P0120,Smart Jacket Plus,Apparel,,FASH,SUP001,829.0,437.92,138.0
+P0121,Essential Jeans,apparel,Women,FASH,SUP006,1169.0,713.85,9.0
+P0122,Max Kurta,Apparel,Women,FASH,SUP001,₹579.00,297.08,12.0
+P0123,Aero Jacket Plus,Apparel,Women,FASH,SUP005,499.0,249.15,7.0
+P0124,Classic Saree,Apparel,Women,FASH,SUP004,609.0,332.27,6.0
+P0125,Prime Jacket,Apparel,Kids,FASH,SUP008,1209.0,553.88,13.0
+P0126,Eco Sneakers,Apparel,Men,FASH,SUP014,719.0,424.96,6.0
+P0127,Max Dress Plus,Apparel,Men,FASH,SUP007,3859.0,3650.07,17.0
+P0128,Lite Sneakers,Apparel,Kids,FASH,SUP012,1429.0,901.13,27.0
+P0129,Essential Saree Plus,Apparel,Men,FASH,SUP013,589.0,353.02,9.0
+P0130,Zen Jeans,Apparel,Kids,FASH,SUP007,2169.0,1281.43,30.0
+P0131,Essential Dress,apparel,Women,FASH,SUP002,2369.0,1441.86,58.0
+P0132,Lite Sneakers Plus,apparel,Men,FASH,SUP010,499.0,297.95,5.0
+P0133,Urban Kurta Plus,APPAREL ,Women,FASH,SUP014,699.0,355.06,11.0
+P0134,Eco T-Shirt,Apparel,Men,FASH,SUP003,1359.0,815.83,21.0
+P0135,Eco Saree,Apparel,Men,FASH,SUP008,3089.0,1527.6,13.0
+P0136,Max Kurta Plus,Apparel,Men,FASH,SUP003,1379.0,776.5,16.0
+P0137,Aero Jeans,Apparel,Women,FASH,SUP015,3589.0,3467.26,7.0
+P0138,Prime T-Shirt Plus,Apparel,Men,FASH,SUP005,429.0,268.64,11.0
+P0139,Royal Saree,Apparel,Women,FASH,SUP003,1169.0,666.22,24.0
+P0140,Zen Dress,Apparel,Kids,FASH,SUP006,1179.0,730.3,5.0
+P0141,Essential Jacket,APPAREL ,Men,FASH,SUP012,879.0,431.68,30.0
+P0142,Royal Saree Plus,apparel,Women,FASH,SUP012,649.0,301.94,252.0
+P0143,Classic Sneakers Plus,apparel,Women,FASH,SUP003,459.0,256.28,11.0
+P0144,Essential Moisturizer,Beauty,,FASH,SUP011,449.0,432.63,18.0
+P0145,Pro Shampoo,Beauty,Haircare,FASH,SUP015,959.0,934.63,14.0
+P0146,Aero Lip Balm,Beauty,Haircare,FASH,SUP001,249.0,115.63,12.0
+P0147,Eco Lip Balm,Beauty,Haircare,FASH,SUP008,1849.0,832.19,130.0
+P0148,Deluxe Shampoo,Beauty,Fragrance,FASH,SUP012,349.0,143.26,16.0
+P0149,Smart Perfume,Beauty,Fragrance,FASH,SUP014,729.0,332.46,22.0
+P0150,Deluxe Shampoo Plus,beauty,Haircare,FASH,SUP004,929.0,493.79,25.0
+P0151,Pro Sunscreen,Beauty,Haircare,FASH,SUP005,979.0,459.05,10.0
+P0152,Classic Lip Balm,Beauty,Fragrance,FASH,SUP012,259.0,115.09,13.0
+P0153,Prime Sunscreen,Beauty,Skincare,FASH,SUP005,₹219.00,119.35,14.0
+P0154,Eco Lip Balm Plus,Beauty,,FASH,SUP011,1939.0,1084.86,12.0
+P0155,Eco Perfume,Beauty,Skincare,FASH,SUP005,829.0,455.1,17.0
+P0156,Smart Face Wash,Beauty,Haircare,FASH,SUP007,459.0,212.48,59.0
+P0157,Lite Lip Balm,beauty,Fragrance,FASH,SUP013,839.0,428.91,22.0
+P0158,Urban Perfume,BEAUTY ,Fragrance,FASH,SUP006,689.0,345.9,8.0
+P0159,Eco Lip Balm Mini,Beauty,Skincare,FASH,SUP012,1959.0,813.43,10.0
+P0160,Essential Shampoo,Beauty,Fragrance,FASH,SUP004,1279.0,1220.92,60.0
+P0161,Urban Perfume Plus,Beauty,Haircare,FASH,SUP005,₹339.00,185.92,103.0
+P0162,Prime Shampoo,Beauty,Skincare,FASH,SUP001,1689.0,956.75,48.0
+P0163,Max Sunscreen,BEAUTY ,Fragrance,FASH,SUP010,1589.0,909.44,10.0
+P0164,Pro Lip Balm,Beauty,Skincare,FASH,SUP001,2489.0,1397.53,18.0
+P0165,Urban Perfume Mini,Beauty,Skincare,FASH,SUP009,2069.0,835.54,14.0
+P0166,Nova Shampoo,Beauty,Skincare,FASH,SUP011,1809.0,845.36,4.0
+P0167,Zen Moisturizer,Beauty,Haircare,FASH,SUP005,₹489.00,239.4,14.0
+P0168,Deluxe Face Wash,Beauty,Haircare,FASH,SUP002,2439.0,975.88,10.0
+P0169,Pro Moisturizer,Beauty,Skincare,FASH,SUP006,₹549.00,282.76,12.0
+P0170,Deluxe Lip Balm,BEAUTY ,Fragrance,FASH,SUP015,1369.0,593.57,14.0
+P0171,Urban Moisturizer,Beauty,,FASH,SUP004,1229.0,540.42,5.0
+P0172,Vista Moisturizer,Beauty,Skincare,FASH,SUP005,1779.0,1033.21,7.0
+P0173,Smart Face Wash Plus,Beauty,Fragrance,FASH,SUP012,₹169.00,101.38,9.0
+P0174,Max Moisturizer,Beauty,Skincare,FASH,SUP003,939.0,884.72,307.0
+P0175,Urban Biscuits,Grocery,Staples,GROC,SUP002,₹539.00,455.21,85.0
+P0176,Eco Biscuits,Grocery,Staples,GROC,SUP008,419.0,370.38,70.0
+P0177,Urban Green Tea,grocery,Beverages,GROC,SUP004,189.0,164.15,95.0
+P0178,Max Green Tea,Grocery,Staples,GROC,SUP003,71.0,64.47,16.0
+P0179,Zen Basmati Rice,Grocery,Snacks,GROC,SUP010,159.0,124.23,47.0
+P0180,Aero Atta,Grocery,Snacks,GROC,SUP014,159.0,126.8,14.0
+P0181,Aero Coffee,Grocery,Staples,GROC,SUP012,95.0,78.67,39.0
+P0182,Max Almonds,GROCERY ,Beverages,GROC,SUP001,249.0,200.2,19.0
+P0183,Essential Green Tea,Grocery,Staples,GROC,SUP007,279.0,237.69,26.0
+P0184,Lite Coffee,Grocery,Snacks,GROC,SUP005,549.0,461.94,43.0
+P0185,Essential Almonds,Grocery,Snacks,GROC,SUP001,119.0,100.08,8.0
+P0186,Nova Almonds,Grocery,Snacks,GROC,SUP003,92.0,73.12,16.0
+P0187,Zen Atta,GROCERY ,Beverages,GROC,SUP001,189.0,161.28,13.0
+P0188,Eco Almonds,Grocery,Staples,GROC,SUP004,269.0,263.95,20.0
+P0189,Royal Green Tea,Grocery,Staples,GROC,SUP003,91.0,78.33,23.0
+P0190,Prime Basmati Rice,Grocery,Beverages,GROC,SUP006,₹129.00,112.16,20.0
+P0191,Zen Atta Plus,Grocery,Snacks,GROC,SUP011,289.0,257.57,9.0
+P0192,Pro Coffee,grocery,Staples,GROC,SUP003,70.0,58.33,29.0
+P0193,Zen Green Tea,Grocery,Snacks,GROC,SUP007,529.0,447.72,61.0
+P0194,Classic Basmati Rice,GROCERY ,Beverages,GROC,SUP014,129.0,101.55,27.0
+P0195,Zen Olive Oil,grocery,Beverages,GROC,SUP005,849.0,721.81,11.0
+P0196,Aero Olive Oil,Grocery,Staples,GROC,SUP010,159.0,133.26,14.0
+P0197,Eco Basmati Rice,Grocery,Beverages,GROC,SUP009,67.0,53.52,17.0
+P0198,Max Coffee,Grocery,Snacks,GROC,SUP013,169.0,140.5,33.0
+P0199,Vista Atta,GROCERY ,Beverages,GROC,SUP006,129.0,110.53,62.0
+P0200,Urban Atta,Grocery,Beverages,GROC,SUP002,249.0,217.9,19.0
+P0201,Max Atta,grocery,Beverages,GROC,SUP013,₹81.00,66.32,113.0
+P0202,Prime Olive Oil,Grocery,Snacks,GROC,SUP015,439.0,388.06,8.0
+P0203,Vista Almonds,Grocery,Snacks,GROC,SUP013,349.0,318.51,16.0
+P0204,Max Atta Plus,Grocery,Snacks,GROC,SUP009,₹51.00,46.64,8.0
+P0205,Prime Olive Oil Plus,Grocery,Beverages,GROC,SUP007,429.0,343.5,13.0
+P0206,Classic Atta,Grocery,Beverages,GROC,SUP013,129.0,102.81,34.0
+P0207,Smart Green Tea,Grocery,Beverages,GROC,SUP004,₹80.00,64.92,131.0
+P0208,Smart Biscuits,Grocery,Staples,GROC,SUP014,809.0,647.37,17.0
+P0209,Smart Coffee,Grocery,Snacks,GROC,SUP008,149.0,134.97,48.0
+P0210,Royal Atta,Grocery,Beverages,GROC,SUP015,849.0,708.91,25.0
+P0211,Max Green Tea Plus,grocery,Staples,GROC,SUP005,70.0,56.61,33.0
+P0212,Aero Olive Oil Plus,Grocery,Beverages,GROC,SUP007,629.0,576.57,20.0
+P0213,Deluxe Biscuits,Grocery,Beverages,GROC,SUP003,349.0,302.67,12.0
+P0214,Classic Olive Oil,Grocery,Staples,GROC,SUP009,229.0,203.81,27.0
+P0215,Lite Green Tea,grocery,Beverages,GROC,SUP004,₹66.00,51.97,171.0
+P0216,Zen Atta Mini,Grocery,Beverages,GROC,SUP006,63.0,52.21,17.0
+P0217,Urban Cricket Bat,Sports,Team Sports,SPRT,SUP008,349.0,230.03,9.0
+P0218,Aero Football,Sports,Team Sports,SPRT,SUP006,4749.0,3318.13,84.0
+P0219,Classic Dumbbells,sports,Fitness,SPRT,SUP001,7939.0,5795.66,8.0
+P0220,Zen Badminton Racket,Sports,Outdoor,SPRT,SUP011,2429.0,1443.61,34.0
+P0221,Max Cricket Bat,Sports,Fitness,SPRT,SUP012,379.0,221.83,8.0
+P0222,Lite Cycle,Sports,Team Sports,SPRT,SUP002,13049.0,9577.59,54.0
+P0223,Deluxe Cricket Bat,Sports,Team Sports,SPRT,SUP010,13649.0,8282.67,38.0
+P0224,Pro Badminton Racket,Sports,Team Sports,SPRT,SUP004,2539.0,1669.66,13.0
+P0225,Aero Badminton Racket,Sports,Outdoor,SPRT,SUP005,"₹1,979.00",1330.7,23.0
+P0226,Max Football,Sports,Team Sports,SPRT,SUP011,429.0,316.1,198.0
+P0227,Urban Cricket Bat Plus,Sports,Team Sports,SPRT,SUP004,3289.0,2447.08,189.0
+P0228,Essential Badminton Racket,Sports,Team Sports,SPRT,SUP015,709.0,469.59,10.0
+P0229,Vista Yoga Mat,SPORTS ,Fitness,SPRT,SUP003,359.0,259.88,13.0
+P0230,Essential Cycle,Sports,Team Sports,SPRT,SUP004,10649.0,7014.21,58.0
+P0231,Essential Badminton Racket Plus,Sports,Outdoor,SPRT,SUP002,3359.0,2025.8,8.0
+P0232,Pro Tent,Sports,Outdoor,SPRT,SUP005,1659.0,977.54,22.0
+P0233,Nova Dumbbells,Sports,Outdoor,SPRT,SUP003,₹609.00,423.54,17.0
+P0234,Deluxe Badminton Racket,Sports,Fitness,SPRT,SUP011,729.0,457.28,5.0
+P0235,Aero Football Plus,Sports,Fitness,SPRT,SUP008,459.0,305.42,17.0
+P0236,Royal Football,Sports,Team Sports,SPRT,SUP007,14699.0,9809.12,8.0
+P0237,Deluxe Cycle,Sports,Outdoor,SPRT,SUP001,3049.0,2168.59,47.0
+P0238,Eco Football,Sports,Team Sports,SPRT,SUP001,1879.0,1122.8,8.0
+P0239,Vista Cricket Bat,Sports,Outdoor,SPRT,SUP010,3789.0,2338.2,37.0
+P0240,Urban Cycle,Sports,Team Sports,SPRT,SUP011,3539.0,2445.08,28.0
+P0025,Royal Smartwatch,Electronics,Mobiles,ELEC,SUP011,15729.0,13496.33,4.0
+P0007,Essential Tablet,Electronics,Accessories,ELEC,SUP003,26599.0,20331.03,22.0
+P0094,Royal Study Table Plus,furniture,Bedroom,HOME,SUP013,7389.0,5337.53,15.0

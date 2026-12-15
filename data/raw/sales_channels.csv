@@ -1,0 +1,5 @@
+channel_code,channel_name,is_online
+STORE,Retail Store,False
+ONLINE,Online Store,True
+APP,Mobile App,True
+MARKET,Marketplace,True
